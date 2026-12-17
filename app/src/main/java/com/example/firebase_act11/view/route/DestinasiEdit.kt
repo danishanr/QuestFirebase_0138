@@ -1,9 +1,10 @@
-import com.example.firebase_act11.view.route.DestinasiNavigasi
+package com.example.firebase_act11.view.route
+
 import com.example.firebase_act11.R
 
-object DestinasiEdit: DestinasiNavigasi {
+object DestinasiEdit : DestinasiNavigasi {
     override val route = "item_edit"
     override val titleRes = R.string.edit_siswa
-    const val itemIdArgs = "idSiswa"
-    val routeWithArgs = "$route/{$itemIdArgs"
+    const val itemIdArg = "idSiswa"
+    val routeWithArgs = "$route/{$itemIdArg}"
 }
