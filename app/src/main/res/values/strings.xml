@@ -12,4 +12,13 @@
     <string name="alamat">Alamat</string>
     <string name="telpon">No. Telepon</string>
     <string name="required_field">* Wajib diisi</string>
+    <string name="update">Edit Siswa</string>
+    <string name="delete">Hapus</string>
+    <string name="nama1">Nama</string>
+    <string name="alamat1">Alamat</string>
+    <string name="telpon1">Telpon</string>
+    <string name="attention">Perhatian</string>
+    <string name="tanya">Apakah Anda yakin ingin menghapus data ini?</string>
+    <string name="no">Tidak</string>
+    <string name="yes">Ya</string>
 </resources>
